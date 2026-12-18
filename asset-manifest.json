@@ -1,11 +1,20 @@
 {
   "files": {
-    "main.css": "/globon-admin-test/static/css/main.04c17d4d.css",
-    "main.js": "/globon-admin-test/static/js/main.0dfd11e1.js",
-    "index.html": "/globon-admin-test/index.html"
+    "main.css": "/globon-admin-test/static/css/main.f98b6e26.css",
+    "main.js": "/globon-admin-test/static/js/main.4b7f9253.js",
+    "static/media/notification-on.svg": "/globon-admin-test/static/media/notification-on.74c3e4de33043b697f5e7164bd0f422d.svg",
+    "static/media/notification-off.svg": "/globon-admin-test/static/media/notification-off.0b8fe9eb7074d71ff42dcc1bd6b5401f.svg",
+    "static/media/information-filled.svg": "/globon-admin-test/static/media/information-filled.01a6ae28a64fe0d6983ab4ad7cf462d0.svg",
+    "index.html": "/globon-admin-test/index.html",
+    "static/media/chevron-down-sm.svg": "/globon-admin-test/static/media/chevron-down-sm.edb589909e41186b5b4f0e715e992b73.svg",
+    "static/media/chevron-down.svg": "/globon-admin-test/static/media/chevron-down.98f0d8e585be9f72e83c520576a397e2.svg",
+    "static/media/close.svg": "/globon-admin-test/static/media/close.daded59d073077a861f1ca71c7b88388.svg",
+    "static/media/chevron-left.svg": "/globon-admin-test/static/media/chevron-left.16b7d4bdab1b5056b88422796bd5f04c.svg",
+    "static/media/divider.svg": "/globon-admin-test/static/media/divider.0a24e3e7616d9f4111269f6ba01757b1.svg",
+    "static/media/status-dot.svg": "/globon-admin-test/static/media/status-dot.897034fc3a1fd42503c87ad050337049.svg"
   },
   "entrypoints": [
-    "static/css/main.04c17d4d.css",
-    "static/js/main.0dfd11e1.js"
+    "static/css/main.f98b6e26.css",
+    "static/js/main.4b7f9253.js"
   ]
 }
