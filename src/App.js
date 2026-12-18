@@ -13,6 +13,7 @@ import {
 } from "react-router-dom";
 import ModalPage from "./component/component/modal/ModalPage";
 import CustomChartList from "./component/chart/CustomChartList";
+import HeaderPage from "./component/layout/header/HeaderPage";
 
 const { Sider, Content } = Layout;
 
@@ -25,6 +26,7 @@ const routeMap = {
   routine: "/content/routine",
   calander: "/component/calander",
   modal: "/component/modal",
+  header: "/layout/header",
 };
 
 // 경로에서 메뉴 키 찾기
@@ -93,6 +95,11 @@ function AppContent() {
         },
       ],
     },
+    {
+      key: "layout",
+      label: "레이아웃",
+      children: [{ key: "header", label: "헤더" }],
+    },
   ];
 
   const handleMenuClick = (e) => {
@@ -109,7 +116,7 @@ function AppContent() {
           onClick={handleMenuClick}
           style={{ width: "100%" }}
           selectedKeys={[currentMenuKey]}
-          defaultOpenKeys={["item1", "item2", "component"]}
+          defaultOpenKeys={["item1", "item2", "component", "layout"]}
           mode="inline"
           items={items}
         />
@@ -125,6 +132,7 @@ function AppContent() {
             <Route path="/content/routine" element={<Routine />} />
             <Route path="/component/calander" element={<CalanderPage />} />
             <Route path="/component/modal" element={<ModalPage />} />
+            <Route path="/layout/header" element={<HeaderPage />} />
           </Routes>
         </div>
       </Content>

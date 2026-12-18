@@ -1,0 +1,63 @@
+/*
+ * 골드마이너 디자인 토큰 (Figma: [디자인] 골드마이너 Design Guide)
+ * 헤더(Header / Header/Editor / Header/Popout) 구성에 쓰이는 토큰만 등록.
+ * Figma 변수 경로의 "/" 를 "-" 로 바꿔 이름 붙임. (예: surface/base/base05 → --surface-base-base05)
+ */
+:root {
+  /* Color - Surface */
+  --surface-base-base05: #0b0d10;
+  --surface-base-base03: #1d212b;
+  --surface-base-base02: #232732;
+  --surface-state-default: #ffffff0a;
+  --surface-state-hover-subtle: #ffffff0f;
+
+  /* Color - Border */
+  --border-default: #ffffff0f;
+  --border-medium: #ffffff1a;
+  --focus-ring: #ffffff;
+
+  /* Color - Text */
+  --text-default: #d6d7da;
+  --text-secondary: #8e9099;
+  --text-tertiary: #6e737e;
+  --text-status-active: #488fff;
+
+  /* Color - Brand / Primitive */
+  --main-goldminer-solid-gm400: #d09c58;
+  --greyscale-opacity-gwa-10: #ffffff1a;
+  --greyscale-opacity-gwa-15: #ffffff26;
+  --emerald-opacity-em400-20: #23cd9b33;
+  --sage-solid-sg400: #85bcad;
+  --sonix-blue-solid-sb400: #488fff;
+  --sonix-blue-solid-sb500: #1f75ff;
+
+  /* Color - Button */
+  --button-ghost-bg-gray-hover: #ffffff0f;
+  --button-ghost-text-gray-default: #d6d7da;
+  --button-outlined-border-gray: #ffffff26;
+  --button-outlined-text-gray-default: #d6d7da;
+
+  /* Spacing */
+  --spacing-nano1: 1px;
+  --spacing-2: 2px;
+  --spacing-4: 4px;
+  --spacing-6: 6px;
+  --spacing-8: 8px;
+  --spacing-10: 10px;
+  --spacing-12: 12px;
+  --spacing-14: 14px;
+  --spacing-16: 16px;
+  --spacing-20: 20px;
+  --spacing-24: 24px;
+  --spacing-28: 28px;
+
+  /* Radius */
+  --radius-6: 6px;
+  --radius-8: 8px;
+  --radius-12: 12px;
+  --radius-max: 999px;
+
+  /* Typography */
+  --font-family-base: "Pretendard", "Pretendard Variable", -apple-system,
+    BlinkMacSystemFont, system-ui, sans-serif;
+}
